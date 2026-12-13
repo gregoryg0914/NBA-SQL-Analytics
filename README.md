@@ -19,7 +19,7 @@ NBA regular-season data from 2013–14 through 2022–23.
 - 6 database tables
 - 54,920 total records
 
-[ NBA Database SQL File](https://github.com/gregoryg0914/NBA-SQL-Analytics/blob/main/Database/NBA_Database[1].sql)
+[ NBA Database SQL File](https://github.com/gregoryg0914/NBA-SQL-Analytics/blob/main/Database/NBA_Database.sql)
 
 ---
 
@@ -103,7 +103,7 @@ Shooting efficiency had the strongest association with winning NBA games. Intere
 
 ### Comeback Efficiency
 
-![Comeback Efficiency](https://github.com/Rparra095/NBA-Analysis/blob/main/Visualizations/Q9%20-%20Comeback%20Efficiency.png)
+![Comeback Efficiency](https://github.com/gregoryg0914/NBA-SQL-Analytics/blob/main/Visualizations/Q9%20-%20Comeback%20Efficiency.png)
 
 The Golden State Warriors had the highest comeback winning percentage at 38.27%. Our analysis also showed that teams facing smaller average halftime deficits generally had greater comeback success.
 
@@ -130,6 +130,6 @@ Our findings show statistical relationships rather than causation. Some games we
 
 ## References
 
-- [NBA Database SQL File](https://github.com/gregoryg0914/NBA-SQL-Analytics/blob/main/Database/NBA_Database[1].sql)
+- [NBA Database SQL File](https://github.com/gregoryg0914/NBA-SQL-Analytics/blob/main/Database/NBA_Database.sql)
 - [NBA Analysis GitHub Repository](https://github.com/gregoryg0914/NBA-SQL-Analytics)
 - [ChatGPT](https://chatgpt.com/) — Assistance with the bonus CROSS APPLY technique, data cleaning and preparation.
