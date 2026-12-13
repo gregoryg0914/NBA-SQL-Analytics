@@ -131,5 +131,5 @@ Our findings show statistical relationships rather than causation. Some games we
 ## References
 
 - [NBA Database SQL File](https://github.com/Rparra095/NBA-Analysis/blob/main/Database%20File/NBA_Database.sql)
-- [NBA Analysis GitHub Repository](https://github.com/Rparra095/NBA-Analysis)
+- [NBA Analysis GitHub Repository]((https://github.com/gregoryg0914/NBA-SQL-Analytics))
 - [ChatGPT](https://chatgpt.com/) — Assistance with the bonus CROSS APPLY technique, data cleaning and preparation.
