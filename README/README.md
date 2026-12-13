@@ -97,7 +97,7 @@ Our project includes 12 analytical queries covering:
 
 ### Blueprint for Winning Basketball
 
-![Blueprint for Winning Basketball](https://github.com/Rparra095/NBA-Analysis/blob/main/Visualizations/Q4%20-%20WInning%20Factors.png)
+![Blueprint for Winning Basketball](https://github.com/gregoryg0914/NBA-SQL-Analytics/blob/main/Visualizations/Q4_-_Winning_Factors.png)
 
 Shooting efficiency had the strongest association with winning NBA games. Interestingly, offensive rebounds were the only statistical advantage associated with a winning percentage below 50%.
 
@@ -107,7 +107,7 @@ Shooting efficiency had the strongest association with winning NBA games. Intere
 
 The Golden State Warriors had the highest comeback winning percentage at 38.27%. Our analysis also showed that teams facing smaller average halftime deficits generally had greater comeback success.
 
-[View all visualizations](https://github.com/Rparra095/NBA-Analysis/tree/main/Visualizations)
+[View all visualizations](https://github.com/gregoryg0914/NBA-SQL-Analytics/blob/main/Visualizations/Q9%20-%20Comeback%20Efficiency.png)
 
 ---
 
@@ -130,6 +130,6 @@ Our findings show statistical relationships rather than causation. Some games we
 
 ## References
 
-- [NBA Database SQL File](https://github.com/Rparra095/NBA-Analysis/blob/main/Database%20File/NBA_Database.sql)
+- [NBA Database SQL File](https://github.com/gregoryg0914/NBA-SQL-Analytics/blob/main/Database/NBA_Database[1].sql)
 - [NBA Analysis GitHub Repository](https://github.com/gregoryg0914/NBA-SQL-Analytics)
 - [ChatGPT](https://chatgpt.com/) — Assistance with the bonus CROSS APPLY technique, data cleaning and preparation.
