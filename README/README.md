@@ -78,7 +78,7 @@ Our project includes 12 analytical queries covering:
 11. Franchise consistency and improvement
 12. Advanced game statistics and winning
 
-[View our SQL scripts](SQL/)
+[View our SQL scripts](https://github.com/gregoryg0914/NBA-SQL-Analytics/blob/main/SQL%20Queries/NBA.sql)
 
 ---
 
