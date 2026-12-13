@@ -19,7 +19,7 @@ NBA regular-season data from 2013–14 through 2022–23.
 - 6 database tables
 - 54,920 total records
 
-[ NBA Database SQL File](https://github.com/Rparra095/NBA-Analysis/blob/main/Database%20File/NBA_Database.sql)
+[ NBA Database SQL File](https://github.com/gregoryg0914/NBA-SQL-Analytics/blob/main/Database/NBA_Database[1].sql)
 
 ---
 
