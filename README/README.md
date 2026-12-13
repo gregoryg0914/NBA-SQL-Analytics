@@ -107,7 +107,7 @@ Shooting efficiency had the strongest association with winning NBA games. Intere
 
 The Golden State Warriors had the highest comeback winning percentage at 38.27%. Our analysis also showed that teams facing smaller average halftime deficits generally had greater comeback success.
 
-[View all visualizations](https://github.com/gregoryg0914/NBA-SQL-Analytics/blob/main/Visualizations/Q9%20-%20Comeback%20Efficiency.png)
+[View all visualizations](https://github.com/gregoryg0914/NBA-SQL-Analytics/tree/main/Visualizations)
 
 ---
 
